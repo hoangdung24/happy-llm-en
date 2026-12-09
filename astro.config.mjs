@@ -27,6 +27,9 @@ export default defineConfig({
 			title: 'Happy-LLM',
 			description: 'English translation of the Happy-LLM tutorial (datawhalechina/happy-llm)',
 			customCss: ['./src/styles/custom.css'],
+			// favicon.ico is the fallback for browsers and crawlers that ignore the
+			// PNG <link> tags added in Head.astro.
+			favicon: '/favicon.ico',
 			components: {
 				// Injects the font preload <link> into every page's <head>.
 				Head: './src/components/Head.astro',
